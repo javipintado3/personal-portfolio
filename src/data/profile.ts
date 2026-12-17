@@ -158,6 +158,24 @@ export const projects: ProjectEntry[] = [
       { src: '/projects/eduvibe/trabajo-de-clase.jpg', alt: 'Módulo de una clase: tareas, fechas límite y estado de entrega' },
     ],
   },
+  {
+    name: 'Pac-Man',
+    period: 'Trabajo de HLC (grado medio, v1) · Reconstruido como v2 en 2026',
+    description:
+      'Nació como mi trabajo final del módulo HLC del grado medio de Sistemas Microinformáticos y Redes, cuando daba mis primeros pasos programando. Años después lo he reconstruido desde cero con JavaScript y Canvas, sin frameworks ni paso de compilación: dos estilos (Bits, de recreativa antigua, y HD, con neón), cuatro modos, siete tipos de fantasma con su propia personalidad, varios laberintos, skins desbloqueables y un modo de dos jugadores, por turnos o a la vez en el mismo laberinto. El sonido se genera al vuelo con la API Web Audio, sin archivos de audio. Es una PWA instalable que funciona sin conexión, con estadísticas y logros, y se adapta a móviles pequeños. Viene con carátula y contraportada dibujadas por código y un manual de instrucciones en PDF, como los juegos de antaño.',
+    tags: ['JavaScript', 'Canvas', 'Web Audio', 'PWA', 'HTML', 'CSS'],
+    github: 'https://github.com/javipintado3/Pacman',
+    demo: 'https://javipintado3.github.io/Pacman/',
+    status: { label: 'En producción', color: 'success' },
+    highlights: ['Dos jugadores a la vez', 'Instalable y sin conexión', 'Sonido hecho con código'],
+    imagesVariant: 'mobile',
+    images: [
+      { src: '/projects/pacman/game.png', alt: 'Partida en estilo Bits con los fantasmas asustados' },
+      { src: '/projects/pacman/together.png', alt: 'Dos Pac-Man, J1 y J2, en el mismo laberinto' },
+      { src: '/projects/pacman/skins.png', alt: 'Pantalla de skins con las bloqueadas y desbloqueadas' },
+      { src: '/projects/pacman/stats.png', alt: 'Estadísticas y logros' },
+    ],
+  },
 ];
 
 export const experience: ExperienceEntry[] = [
